@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soundcycle"
+version = "0.1.0"
+description = "Small scaffold for soundcycle"
+authors = [ { name = "misterwhite1984" } ]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
